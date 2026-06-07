@@ -175,9 +175,9 @@ en estas secciones se define un titulo que se mostrara en pantalla al teletransp
 ### subtitle - define el subtitulo de teletransporte
 ### time - define el tiempo en ticks que se muestra el titulo
 
-### spawn - usa ```yaml /spawn set``` para definir tu posision en ese momento como spawn, los usuarios podran teletransportarse usando el comando "/spawn"
-### warps - usa ```yaml /warp set <nombre>``` para definir tu posision en ese momento como warp, los usuarios podran teletransportarse usando el comando "/warp <nombre>"
-### pwarps - usa ```yaml /pwarp set <nombre>``` para definir tu posision en ese momento como pwarp, los usuarios podran teletransportarse usando el comando "/pwarp <nombre>" (esta funcion fue pensada para usuarios y esta limitado a un solo pwarp por usuario)
-### homes - usa ```yaml /home set``` para definir tu posision en ese momento como home, podras teletransportarte a tu casa utilizando el comando "/home" (esta funcion esta limitada a un hogar por usuario)
+### spawn - usa ```/spawn set``` para definir tu posision en ese momento como spawn, los usuarios podran teletransportarse usando el comando ```/spawn```
+### warps - usa ```/warp set <nombre>``` para definir tu posision en ese momento como warp, los usuarios podran teletransportarse usando el comando ```/warp <nombre>```
+### pwarps - usa ```/pwarp set <nombre>``` para definir tu posision en ese momento como pwarp, los usuarios podran teletransportarse usando el comando ```/pwarp <nombre>``` (esta funcion fue pensada para usuarios y esta limitado a un solo pwarp por usuario)
+### homes - usa ```/home set``` para definir tu posision en ese momento como home, podras teletransportarte a tu casa utilizando el comando ```/home``` (esta funcion esta limitada a un hogar por usuario)
 
 abajo de la configuracion de los titulos apareceran las localizaciones de cada warp,pwarp,home o el spawn separadas por nombre y/o usuario, se recomienda encarecidamente no modificar ninguna de estas ya que el plugin utiliza esta informacion para saber a donde teletransportar a los jugadores en cada caso
