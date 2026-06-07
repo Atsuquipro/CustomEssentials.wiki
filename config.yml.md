@@ -1,5 +1,5 @@
 ### config.yml
-´´´yml
+´´´yaml
 config:
   chat:
     global:
