@@ -1,6 +1,6 @@
 # ESPAÑOL
 
-Esta página explica todas las opciones disponibles en el archivo `config.yml`.
+Esta página explica todas las opciones de "kits" y "cosmetics" en el archivo `config.yml`.
 
 ---
 
@@ -443,7 +443,7 @@ cosmetics:
 
 # ENGLISH
 
-This page explains all available configuration options for kits and hats in the `config.yml` file.
+This page explains all available configuration options for "kits" and "cosmetics" in the `config.yml` file.
 
 ---
 
