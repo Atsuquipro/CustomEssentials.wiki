@@ -1,4 +1,4 @@
-# Configuración
+# ESPAÑOL
 
 Esta página explica todas las opciones disponibles en el archivo `config.yml`.
 
@@ -440,6 +440,8 @@ cosmetics:
         list:
           - speed:1:40
 ```
+
+# ENGLISH
 
 This page explains all available configuration options for kits and hats in the `config.yml` file.
 
